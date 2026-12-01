@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.jetfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "JetFlameMixin",
+    "JetGlowMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "jetfix"
+version = "1.0.0"
+displayName = "Jet Foot Particle Fix"
+authors = "jetfix"
+description = '''Standalone addon for Let it Walk: replaces the heavy Veil dynamic light and custom flame mesh on jet feet / jet mounts with cheap vanilla torch particles (FLAME + SMOKE).'''
+
+[[mixins]]
+config = "mixins.jetfix.json"
+
+[[dependencies.jetfix]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.jetfix]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.jetfix]]
+modId = "let_it_walk"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
