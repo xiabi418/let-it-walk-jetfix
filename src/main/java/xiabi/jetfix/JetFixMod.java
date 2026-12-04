@@ -1,4 +1,4 @@
-package dev.jetfix;
+package xiabi.jetfix;
 
 import net.neoforged.fml.common.Mod;
 

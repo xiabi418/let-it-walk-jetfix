@@ -1,4 +1,4 @@
-package dev.jetfix.mixin;
+package xiabi.jetfix.mixin;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.renderer.MultiBufferSource;

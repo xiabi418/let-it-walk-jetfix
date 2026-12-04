@@ -38,9 +38,9 @@ and the original mod. NeoForge 1.21.1 runs on Mojang mappings, so the mixins use
 ## Source layout
 
 ```
-src/main/java/dev/jetfix/JetFixMod.java              # @Mod("jetfix") dummy entrypoint
-src/main/java/dev/jetfix/mixin/JetFlameMixin.java    # replaces flame with particles
-src/main/java/dev/jetfix/mixin/JetGlowMixin.java     # kills Veil point light
+src/main/java/xiabi/jetfix/JetFixMod.java              # @Mod("jetfix") dummy entrypoint
+src/main/java/xiabi/jetfix/mixin/JetFlameMixin.java    # replaces flame with particles
+src/main/java/xiabi/jetfix/mixin/JetGlowMixin.java     # kills Veil point light
 src/main/resources/META-INF/neoforge.mods.toml
 src/main/resources/mixins.jetfix.json
 stubs/                                               # compile-only MC stubs

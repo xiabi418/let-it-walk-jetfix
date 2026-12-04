@@ -1,4 +1,4 @@
-package dev.jetfix.mixin;
+package xiabi.jetfix.mixin;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.phys.Vec3;
