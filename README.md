@@ -1,4 +1,4 @@
-# Jet Foot Particle Fix (`jetfix`)
+# Jet Foot Mobile Fix (`jetfix`)
 
 A **standalone NeoForge 1.21.1 addon** for the mod **Let it Walk!** (`let_it_walk`).
 It does **not** modify the original jar — two Mixins intercept the mod at runtime.

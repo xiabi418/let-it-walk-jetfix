@@ -5,7 +5,7 @@ license = "MIT"
 [[mods]]
 modId = "jetfix"
 version = "1.0.0"
-displayName = "Jet Foot Particle Fix"
+displayName = "Jet Foot Mobile Fix"
 authors = "xiabi"
 description = '''
 Standalone addon for Let it Walk.
