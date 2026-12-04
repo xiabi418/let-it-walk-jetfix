@@ -7,6 +7,7 @@ modId = "jetfix"
 version = "1.0.0"
 displayName = "Jet Foot Mobile Fix"
 authors = "xiabi"
+logoFile = "icon.png"
 description = '''
 Standalone addon for Let it Walk.
 Replaces the Veil dynamic light and custom flame mesh on jet feet.
