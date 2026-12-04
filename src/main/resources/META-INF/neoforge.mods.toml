@@ -6,8 +6,12 @@ license = "MIT"
 modId = "jetfix"
 version = "1.0.0"
 displayName = "Jet Foot Particle Fix"
-authors = "jetfix"
-description = '''Standalone addon for Let it Walk: replaces the heavy Veil dynamic light and custom flame mesh on jet feet / jet mounts with cheap vanilla torch particles (FLAME + SMOKE).'''
+authors = "xiabi"
+description = '''
+Standalone addon for Let it Walk.
+Replaces the Veil dynamic light and custom flame mesh on jet feet.
+Use cheap vanilla particles to Compatible mobile environment(Such as pojavlauncher).
+'''
 
 [[mixins]]
 config = "mixins.jetfix.json"
